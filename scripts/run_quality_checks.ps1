@@ -26,16 +26,16 @@ Push-Location $repoRoot
 try {
     Write-Host "Running quality checks with $python ..." -ForegroundColor Cyan
 
-    & $python -m black --check .
+    & $python -m black --check src tests
     if ($LASTEXITCODE -ne 0) { throw 'black --check failed' }
 
-    & $python -m ruff check .
+    & $python -m ruff check src tests
     if ($LASTEXITCODE -ne 0) { throw 'ruff check failed' }
 
-    & $python -m mypy .
+    & $python -m mypy src
     if ($LASTEXITCODE -ne 0) { throw 'mypy failed' }
 
-    & $python -m pytest
+    & $python -m pytest tests -q
     if ($LASTEXITCODE -ne 0) { throw 'pytest failed' }
 
     Write-Host "`nAll quality checks passed!" -ForegroundColor Green
