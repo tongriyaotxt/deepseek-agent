@@ -1,0 +1,38 @@
+[
+  {
+    "id": "code-001",
+    "name": "LRU Cache",
+    "category": "code",
+    "prompt": "Implement an LRU Cache in Python with O(1) get and put operations, and write unit tests in tests/test_lru_cache.py."
+  },
+  {
+    "id": "code-002",
+    "name": "Fibonacci",
+    "category": "code",
+    "prompt": "Write a Python module fibonacci.py with both recursive and iterative fibonacci functions, and add tests in tests/test_fibonacci.py."
+  },
+  {
+    "id": "code-003",
+    "name": "JSON Validator",
+    "category": "code",
+    "prompt": "Create json_validator.py with a function is_valid_json(s: str) -> bool that returns True if the input is valid JSON, and write tests in tests/test_json_validator.py."
+  },
+  {
+    "id": "research-001",
+    "name": "AI Agent Safety",
+    "category": "research",
+    "prompt": "Research recent advances in AI Agent safety, especially MCP tool poisoning attacks, and write a one-page summary report.md with citations."
+  },
+  {
+    "id": "research-002",
+    "name": "DeepSeek-R1 Technical Report",
+    "category": "research",
+    "prompt": "Research the key technical innovations of DeepSeek-R1 (e.g., RL training, GRPO, cold start) and write a structured report report.md with citations."
+  },
+  {
+    "id": "general-001",
+    "name": "Batch File Renamer",
+    "category": "general",
+    "prompt": "Create a Python script renamer.py that renames all .txt files in a directory by adding a numeric prefix (001_, 002_, etc.). Write usage instructions in README.md."
+  }
+]
