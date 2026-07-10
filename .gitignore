@@ -25,6 +25,11 @@ src/*.egg-info/
 .deepdesk/
 *.log
 
+# Secrets
+.env
+.env.local
+.env.*.local
+
 # OS
 .DS_Store
 Thumbs.db
