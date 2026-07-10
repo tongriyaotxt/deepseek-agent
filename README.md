@@ -1,10 +1,10 @@
 # DeepDesk Terminal Agent (DTA)
 
-A terminal-native autonomous agent harness built for DeepSeek models.
+A terminal-native, MCP-powered autonomous agent harness for DeepSeek models.
 
 > **Model + Harness = Agent**
 
-DTA is designed as a Claude Code / Codex CLI competitor: you type natural-language tasks in your terminal, and the agent plans, executes, verifies, and delivers results.
+DTA turns natural-language tasks into verified deliverables: you type a task in your terminal, and the agent plans, executes, reflects on failures, and delivers results. It is designed as an open, reproducible alternative to closed terminal agents such as Claude Code and Codex CLI.
 
 ## Features
 

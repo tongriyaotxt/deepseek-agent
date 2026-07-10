@@ -1,7 +1,7 @@
 [project]
 name = "deepdesk-terminal-agent"
 version = "0.1.0"
-description = "A terminal-native agent harness for DeepSeek, targeting Claude Code/Codex CLI."
+description = "Terminal-native, MCP-powered autonomous agent harness for DeepSeek with ReAct reasoning, multi-agent orchestration, vector memory, reflection, and built-in benchmark."
 authors = [{ name = "DeepDesk Team" }]
 readme = "README.md"
 requires-python = ">=3.10"
